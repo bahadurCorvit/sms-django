@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Student Management{% endblock %}</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'student/css/style.css' %}">
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <h1>Student Management System</h1>
+    <nav>
+        <a href="{% url 'home' %}">Home</a> |
+        <a href="{% url 'all_students' %}">All Students</a> |
+        <a href="{% url 'add_student' %}">Add Student</a>
+    </nav>
+</header>
+
+<!-- Main Content -->
+<main>
+    {% block content %}{% endblock %}
+</main>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2025 My Django Project | All rights reserved.</p>
+</footer>
+
+<script src="{% static 'student/js/main.js' %}"></script>
+</body>
+</html>
